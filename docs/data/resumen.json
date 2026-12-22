@@ -1,12 +1,12 @@
 {
   "serie": "SF43718",
   "descripcion": "Tipo de cambio FIX, pesos por dólar (Banxico)",
-  "fecha": "2026-12-21",
-  "ultimo": 19.9452,
-  "variacion_diaria": -0.1475,
-  "variacion_diaria_pct": -0.734,
-  "media_movil_20": 19.7914,
-  "volatilidad_30d_anualizada_pct": 10.2,
+  "fecha": "2026-12-22",
+  "ultimo": 19.964,
+  "variacion_diaria": 0.0188,
+  "variacion_diaria_pct": 0.094,
+  "media_movil_20": 19.8212,
+  "volatilidad_30d_anualizada_pct": 10.14,
   "min_52s": {
     "valor": 16.8748,
     "fecha": "2026-09-04"
@@ -15,8 +15,8 @@
     "valor": 20.0927,
     "fecha": "2026-12-18"
   },
-  "variacion_anio_pct": 10.8,
-  "observaciones": 3010,
+  "variacion_anio_pct": 10.9,
+  "observaciones": 3011,
   "desde": "2015-01-02",
-  "actualizado": "2026-12-21T19:39-06:00"
+  "actualizado": "2026-12-22T17:54-06:00"
 }
